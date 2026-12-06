@@ -1,0 +1,23 @@
+meta {
+  name: generate_interview
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:8080/question
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "company": "Microsoft",
+    "role": "Principle Engineer",
+    "jd": "https://www.linkedin.com/jobs/view/4490361475/"
+  }
+}
+
+body:multipart-form {
+  resume: @file(/Users/I550019/Downloads/Swapnil-Resume.pdf)
+}
